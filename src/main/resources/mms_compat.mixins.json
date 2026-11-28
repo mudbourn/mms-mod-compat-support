@@ -21,6 +21,7 @@
     "ChatEmojiMixin",
     "ChatEmojiSuggestionsMixin",
     "DoubleBlurGuardMixin",
+    "OitMissingPipelineGuardMixin",
     "SoundLibraryReleaseGuardMixin"
   ],
   "injectors": {
