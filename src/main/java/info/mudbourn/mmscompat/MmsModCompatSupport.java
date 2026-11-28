@@ -48,6 +48,11 @@ public class MmsModCompatSupport implements ModInitializer {
             info.mudbourn.mmscompat.aerialhell.TrinketTotems.register();
         }
 
+        // Stackable sizes for items registered after Stackable's init
+        if (FabricLoader.getInstance().isModLoaded("stackable")) {
+            info.mudbourn.mmscompat.stackable.StackableLateOverrides.register();
+        }
+
         if (FabricLoader.getInstance().isModLoaded("ferrite")) {
             info.mudbourn.mmscompat.ferrite.FerriteOreOff.register();
         }

@@ -13,7 +13,9 @@
     "InfinityAnyArrowMixin",
     "InfinityMultishotMixin",
     "DirtyAttributeSnapshotMixin",
-    "LegacySavedDataMixin"
+    "LegacySavedDataMixin",
+    "SolidBucketStackMixin",
+    "DispenseStackRemainderMixin"
   ],
   "client": [
     "ChatEmojiMixin",

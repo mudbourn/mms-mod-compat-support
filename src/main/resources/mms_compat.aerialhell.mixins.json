@@ -15,6 +15,7 @@
   "mixins": [
     "BiomeCorruptionCopyMixin",
     "BiomeShifterFieldSizeMixin",
+    "RubyBucketStackMixin",
     "TotemHandConditionMixin"
   ]
 }
