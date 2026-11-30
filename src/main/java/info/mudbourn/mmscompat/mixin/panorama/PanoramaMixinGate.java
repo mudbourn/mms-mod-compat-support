@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Set;
 
 /**
- * Gates the panorama perspective patch on Perspective API being loaded.
+ * Gates the panorama perspective patch on Perspective API being loaded; the rest always apply.
  */
 public class PanoramaMixinGate implements IMixinConfigPlugin {
 
@@ -16,7 +16,7 @@ public class PanoramaMixinGate implements IMixinConfigPlugin {
 
     @Override public void onLoad(String mixinPackage) {}
     @Override public String getRefMapperConfig() { return null; }
-    @Override public boolean shouldApplyMixin(String targetClassName, String mixinClassName) { return present; }
+    @Override public boolean shouldApplyMixin(String targetClassName, String mixinClassName) { return present || !mixinClassName.endsWith("PanoramaFirstPersonMixin"); }
     @Override public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {}
     @Override public List<String> getMixins() { return List.of(); }
     @Override public void preApply(String targetClassName, org.objectweb.asm.tree.ClassNode targetClass, String mixinClassName, org.spongepowered.asm.mixin.extensibility.IMixinInfo mixinInfo) {}
