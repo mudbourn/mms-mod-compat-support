@@ -1,6 +1,7 @@
 package info.mudbourn.mmscompat.bubble;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.SectionPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.protocol.Packet;
@@ -74,7 +75,7 @@ public class SurveillanceCameraBlockEntity extends BlockEntity {
 
     /** Advances the automatic sweep once per game tick. */
     public void advance(Level level) {
-        if (manual || lastAdvance == level.getGameTime()) {
+        if (manual || lastAdvance == level.getGameTime() || !loaded(level, worldPosition)) {
             return;
         }
         lastAdvance = level.getGameTime();
@@ -107,8 +108,15 @@ public class SurveillanceCameraBlockEntity extends BlockEntity {
             center.y,
             center.z + side * rightZ + 0.5 * forwardZ
         );
+        if (!loaded(level, probe)) {
+            return true;
+        }
         BlockState state = level.getBlockState(probe);
         return !state.isAir() && !state.getCollisionShape(level, probe).isEmpty();
+    }
+
+    private static boolean loaded(Level level, BlockPos pos) {
+        return level.getChunkSource().getChunkNow(SectionPos.blockToSectionCoord(pos.getX()), SectionPos.blockToSectionCoord(pos.getZ())) != null;
     }
 
     /** Sends the server's state to watching clients so their sweep cannot drift. */
