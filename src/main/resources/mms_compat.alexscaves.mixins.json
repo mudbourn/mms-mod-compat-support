@@ -5,6 +5,7 @@
   "plugin": "info.mudbourn.mmscompat.mixin.alexscaves.AlexsCavesMixinGate",
   "client": [
     "AcLightmapNullPlayerMixin",
+    "AmbersolShineDepthMixin",
     "DarknessHoodScaleMixin"
   ],
   "injectors": {

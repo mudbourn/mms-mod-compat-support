@@ -22,6 +22,9 @@
     "ChatEmojiSuggestionsMixin",
     "DoubleBlurGuardMixin",
     "OitMissingPipelineGuardMixin",
+    "OitMissingPipelineSolidPhaseMixin",
+    "RenderSetupOitAccessor",
+    "RenderTypeSetupAccessor",
     "SoundLibraryReleaseGuardMixin"
   ],
   "injectors": {
