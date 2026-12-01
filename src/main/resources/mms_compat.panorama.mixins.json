@@ -4,7 +4,9 @@
   "compatibilityLevel": "JAVA_25",
   "plugin": "info.mudbourn.mmscompat.mixin.panorama.PanoramaMixinGate",
   "client": [
+    "PanoramaCaptureMixin",
     "PanoramaFirstPersonMixin",
+    "PanoramaFlushMixin",
     "PanoramaHidePlayerMixin"
   ],
   "injectors": {

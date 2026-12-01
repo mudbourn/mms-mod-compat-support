@@ -1,6 +1,5 @@
 package info.mudbourn.mmscompat.mixin.panorama;
 
-import info.mudbourn.mmscompat.client.PanoramaCapture;
 import java.io.File;
 import java.lang.reflect.Method;
 import net.minecraft.client.Minecraft;
@@ -11,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-// Marks a panorama capture and turns Perspective API off for it, so it is taken from the player's eyes.
+// Turns Perspective API off during a panorama capture, so it is taken from the player's eyes.
 @Mixin(Minecraft.class)
 public abstract class PanoramaFirstPersonMixin {
 
@@ -23,7 +22,6 @@ public abstract class PanoramaFirstPersonMixin {
 
     @Inject(method = "grabPanoramixScreenshot", at = @At("HEAD"))
     private void mmsCompat$disablePerspective(File folder, CallbackInfoReturnable<Component> info) {
-        PanoramaCapture.active = true;
         mmsCompat$restorePerspective = mmsCompat$isEnabled();
         if (mmsCompat$restorePerspective) {
             mmsCompat$setEnabled(false);
@@ -32,7 +30,6 @@ public abstract class PanoramaFirstPersonMixin {
 
     @Inject(method = "grabPanoramixScreenshot", at = @At("RETURN"))
     private void mmsCompat$restorePerspective(File folder, CallbackInfoReturnable<Component> info) {
-        PanoramaCapture.active = false;
         if (mmsCompat$restorePerspective) {
             mmsCompat$restorePerspective = false;
             mmsCompat$setEnabled(true);
