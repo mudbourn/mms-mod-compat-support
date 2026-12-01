@@ -6,7 +6,6 @@
   "client": [
     "PanoramaCaptureMixin",
     "PanoramaFirstPersonMixin",
-    "PanoramaFlushMixin",
     "PanoramaHidePlayerMixin"
   ],
   "injectors": {
