@@ -21,7 +21,7 @@ public class JeiLifecycleReRegisterMixin {
         cancellable = true,
         remap = false
     )
-    private void mmsCompat$registerOnce(@Coerce Object lifecycleHandler, Minecraft client, CallbackInfo ci) {
+    private static void mmsCompat$registerOnce(@Coerce Object lifecycleHandler, Minecraft client, CallbackInfo ci) {
         if (mmsCompat$lifecycleRegistered) {
             ci.cancel();
             return;
