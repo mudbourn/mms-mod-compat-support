@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_chain",
+  "textures": {
+    "texture": "netherdescent:block/pendorite_chain",
+    "particle": "netherdescent:block/pendorite_chain"
+  }
+}
