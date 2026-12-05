@@ -53,7 +53,8 @@
     "mms_compat.spellengine.mixins.json",
     "mms_compat.sharedkeys.mixins.json",
     "mms_compat.trashslot.mixins.json",
-    "mms_compat.kielsonsapi.mixins.json"
+    "mms_compat.kielsonsapi.mixins.json",
+    "mms_compat.moreculling.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.20.1",

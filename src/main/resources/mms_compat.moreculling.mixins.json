@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "info.mudbourn.mmscompat.mixin.moreculling",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "info.mudbourn.mmscompat.mixin.moreculling.MoreCullingMixinGate",
+  "mixins": [],
+  "client": [
+    "NullModelGuardMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
