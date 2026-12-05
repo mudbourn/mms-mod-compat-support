@@ -17,17 +17,19 @@ import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-// Applies Stackable's per-item stack sizes once every mod's items exist, covering ids Stackable skipped at its own init.
 public final class StackableLateOverrides {
 
     private static final Logger LOG = LoggerFactory.getLogger("mms_compat");
-    private static final String CONFIG = "Stackable.json";
+    private static final String[] CONFIGS = {"Stackable.json", "Stackable-late.json"};
 
     private StackableLateOverrides() {
     }
 
     public static void register() {
-        Map<Identifier, Integer> sizes = read(FabricLoader.getInstance().getConfigDir().resolve(CONFIG));
+        Map<Identifier, Integer> sizes = new HashMap<>();
+        for (String name : CONFIGS) {
+            sizes.putAll(read(FabricLoader.getInstance().getConfigDir().resolve(name)));
+        }
         if (sizes.isEmpty()) {
             return;
         }
