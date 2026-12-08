@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "biomeswevegone"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:oddion_bulb_bag"
+  ],
+  "result": {
+    "id": "biomeswevegone:oddion_bulb",
+    "count": 9
+  }
+}

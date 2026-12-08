@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:wheat_seeds_bag"
+  ],
+  "result": {
+    "id": "minecraft:wheat_seeds",
+    "count": 9
+  }
+}

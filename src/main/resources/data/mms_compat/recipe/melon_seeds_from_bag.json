@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:melon_seeds_bag"
+  ],
+  "result": {
+    "id": "minecraft:melon_seeds",
+    "count": 9
+  }
+}

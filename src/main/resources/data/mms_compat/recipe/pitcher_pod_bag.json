@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:pitcher_pod"
+  },
+  "result": {
+    "id": "mms_compat:pitcher_pod_bag",
+    "count": 1
+  }
+}

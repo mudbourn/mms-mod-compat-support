@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:nether_wart_bag"
+  ],
+  "result": {
+    "id": "minecraft:nether_wart",
+    "count": 9
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:torchflower_seeds_bag"
+  ],
+  "result": {
+    "id": "minecraft:torchflower_seeds",
+    "count": 9
+  }
+}

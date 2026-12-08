@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "rusticdelight"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:dark_bell_pepper_seeds_bag"
+  ],
+  "result": {
+    "id": "rusticdelight:dark_bell_pepper_seeds",
+    "count": 9
+  }
+}

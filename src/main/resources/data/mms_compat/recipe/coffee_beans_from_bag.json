@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "rusticdelight"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:coffee_beans_bag"
+  ],
+  "result": {
+    "id": "rusticdelight:coffee_beans",
+    "count": 9
+  }
+}

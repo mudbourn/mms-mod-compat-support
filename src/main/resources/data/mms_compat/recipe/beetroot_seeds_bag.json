@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:beetroot_seeds"
+  },
+  "result": {
+    "id": "mms_compat:beetroot_seeds_bag",
+    "count": 1
+  }
+}

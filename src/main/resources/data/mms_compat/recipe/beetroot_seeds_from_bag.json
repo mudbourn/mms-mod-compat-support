@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:beetroot_seeds_bag"
+  ],
+  "result": {
+    "id": "minecraft:beetroot_seeds",
+    "count": 9
+  }
+}

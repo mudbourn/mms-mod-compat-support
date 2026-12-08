@@ -18,6 +18,9 @@ public class MmsModCompatSupport implements ModInitializer {
         info.mudbourn.mmscompat.mait.BabySkeletonWeapons.register();
         info.mudbourn.mmscompat.waypoint.SharedWaypointServer.register();
 
+        // Seed bags
+        info.mudbourn.mmscompat.seedbag.SeedBags.register();
+
         // PvP arrow limit
         info.mudbourn.mmscompat.ranged.PvpArrowLimit.register();
 

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mms_compat:item/vibrant_aerial_berry_seeds_bag"
+  }
+}

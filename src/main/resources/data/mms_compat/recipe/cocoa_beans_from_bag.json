@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:cocoa_beans_bag"
+  ],
+  "result": {
+    "id": "minecraft:cocoa_beans",
+    "count": 9
+  }
+}

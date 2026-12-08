@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:pitcher_pod_bag"
+  ],
+  "result": {
+    "id": "minecraft:pitcher_pod",
+    "count": 9
+  }
+}

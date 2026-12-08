@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "aerialhell"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:blue_meanie_spores_bag"
+  ],
+  "result": {
+    "id": "aerialhell:blue_meanie_spores",
+    "count": 9
+  }
+}

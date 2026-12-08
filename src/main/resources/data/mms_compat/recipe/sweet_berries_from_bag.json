@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:sweet_berries_bag"
+  ],
+  "result": {
+    "id": "minecraft:sweet_berries",
+    "count": 9
+  }
+}

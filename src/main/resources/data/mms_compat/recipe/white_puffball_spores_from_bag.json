@@ -1,0 +1,19 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "biomeswevegone"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mms_compat:white_puffball_spores_bag"
+  ],
+  "result": {
+    "id": "biomeswevegone:white_puffball_spores",
+    "count": 9
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:torchflower_seeds"
+  },
+  "result": {
+    "id": "mms_compat:torchflower_seeds_bag",
+    "count": 1
+  }
+}
