@@ -69,6 +69,11 @@ public class MmsModCompatSupport implements ModInitializer {
             BubbleContent.register();
         }
 
+        // Vanilla data that Nekoma's Fixed replaces
+        if (FabricLoader.getInstance().isModLoaded("nekomasfixed")) {
+            info.mudbourn.mmscompat.nekoma.VanillaRestores.register();
+        }
+
         // Xaero's World Map chunk sync (server-side packet handler)
 
         LOG.info("MMS Mod Compat Support loaded - creative-tab dedup, REI null-filter fix, creative embargo, Xaero chunk sync.");
