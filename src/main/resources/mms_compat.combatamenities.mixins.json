@@ -15,10 +15,17 @@
     "ParryStreakRaiseMixin",
     "UnparryableMarkMixin",
     "UnparryableClearMixin",
-    "UnparryableUseItemMixin"
+    "UnparryableUseItemMixin",
+    "ShieldGuardRestoreMixin",
+    "ShieldGuardTailBeforeMixin",
+    "ShieldGuardTailAfterMixin"
   ],
   "client": [
-    "TrinketsCreativeAnchorMixin"
+    "TrinketsCreativeAnchorMixin",
+    "HolsterBackMixin",
+    "HolsterBeltMixin",
+    "HolsterLayerAccessor",
+    "HolsterModelMixin"
   ],
   "injectors": {
     "defaultRequire": 1

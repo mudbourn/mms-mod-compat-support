@@ -54,7 +54,8 @@
     "mms_compat.sharedkeys.mixins.json",
     "mms_compat.trashslot.mixins.json",
     "mms_compat.kielsonsapi.mixins.json",
-    "mms_compat.moreculling.mixins.json"
+    "mms_compat.moreculling.mixins.json",
+    "mms_compat.nekomasfixed.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.20.1",

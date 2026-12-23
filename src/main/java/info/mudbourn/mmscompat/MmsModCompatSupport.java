@@ -38,6 +38,7 @@ public class MmsModCompatSupport implements ModInitializer {
         // Perfect blocks skip Combat Amenities' shield cooldown
         if (FabricLoader.getInstance().isModLoaded("combatamenities")) {
             info.mudbourn.mmscompat.ca.PerfectBlockCooldown.register();
+            info.mudbourn.mmscompat.ca.LeakedGuards.register();
         }
 
         // A Totem of Possession worn in a trinket slot, used with the possess key

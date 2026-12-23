@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "info.mudbourn.mmscompat.mixin.nekomasfixed",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "info.mudbourn.mmscompat.mixin.nekomasfixed.NekomasFixedMixinGate",
+  "mixins": [
+    "RimeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
