@@ -38,11 +38,13 @@ public final class HolsterPose {
     private static final float RIM = 0.9F;
     private static final float BODY_HALF_DEPTH = 0.125F;
     private static final float LEG_WIDTH = 0.25F;
+    private static final float BELT_SHIELD_TILT = (float) Math.toRadians(90.0D);
 
     private static final List<HeldLayer> LAYERS = new ArrayList<>();
     private static final Matrix4f BODY = new Matrix4f();
     private static float slant;
     private static float gripRoom;
+    private static float shieldTilt;
     private static boolean resolving;
 
     private HolsterPose() {
@@ -60,6 +62,7 @@ public final class HolsterPose {
         Matrix4f slot = BODY.invert(new Matrix4f()).mul(poseStack.last().pose());
 
         gripRoom = belt ? LEG_WIDTH : slot.m32() + BODY_HALF_DEPTH - 2.0F * SPRITE_HALF_DEPTH;
+        shieldTilt = belt ? Math.copySign(BELT_SHIELD_TILT, slot.m20()) : 0.0F;
 
         float facing = belt ? slot.m20() * slot.m30() : slot.m22();
 
@@ -170,7 +173,9 @@ public final class HolsterPose {
                 ? new Quaternionf().rotateX((float) Math.PI)
                 : new Quaternionf().rotateZ((float) Math.PI);
 
-            return upright.mul(rest);
+            upright.mul(rest);
+
+            return isShield(stack) ? upright.rotateLocalZ(shieldTilt) : upright;
         }
 
         if (size.z <= FLAT_DEPTH && isMirroredSprite(hand)) {
