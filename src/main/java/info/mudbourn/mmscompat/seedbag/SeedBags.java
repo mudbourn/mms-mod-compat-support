@@ -11,7 +11,6 @@ import net.minecraft.world.item.Item;
 
 import java.util.List;
 
-/** Seed bags: nine seeds packed into one item and back, like a storage block. */
 public final class SeedBags {
 
     private static final List<String> NAMES = List.of(
@@ -43,7 +42,8 @@ public final class SeedBags {
         "coffee_beans_bag",
         "cotton_seeds_bag",
         "dark_bell_pepper_seeds_bag",
-        "pale_bell_pepper_seeds_bag"
+        "pale_bell_pepper_seeds_bag",
+        "roasted_coffee_beans_bag"
     );
 
     private static final List<Item> BAGS = NAMES.stream().map(SeedBags::item).toList();
