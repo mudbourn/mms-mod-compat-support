@@ -36,9 +36,6 @@ public class MmsModCompatSupportClient implements ClientModInitializer {
         if (FabricLoader.getInstance().isModLoaded("mob-ai-tweaks")) {
             info.mudbourn.mmscompat.client.mait.ParryWindowGlow.register();
         }
-        if (FabricLoader.getInstance().isModLoaded("spell_engine")) {
-            info.mudbourn.mmscompat.client.spellengine.SpellHotbarToggle.register();
-        }
         if (info.mudbourn.mmscompat.mixin.thirdperson.ThirdPersonMixinGate.ENABLED
                 && FabricLoader.getInstance().isModLoaded("leawind_third_person")) {
             CrampedFirstPerson.register();

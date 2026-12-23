@@ -35,10 +35,14 @@ public final class HolsterPose {
     private static final float FLAT_DEPTH = 0.08F;
     private static final float SPRITE_HALF_DEPTH = 0.03125F;
     private static final float RAISED = 0.7F;
+    private static final float RIM = 0.9F;
+    private static final float BODY_HALF_DEPTH = 0.125F;
+    private static final float LEG_WIDTH = 0.25F;
 
     private static final List<HeldLayer> LAYERS = new ArrayList<>();
     private static final Matrix4f BODY = new Matrix4f();
     private static float slant;
+    private static float gripRoom;
     private static boolean resolving;
 
     private HolsterPose() {
@@ -54,6 +58,8 @@ public final class HolsterPose {
 
     public static float outward(PoseStack poseStack, boolean belt) {
         Matrix4f slot = BODY.invert(new Matrix4f()).mul(poseStack.last().pose());
+
+        gripRoom = belt ? LEG_WIDTH : slot.m32() + BODY_HALF_DEPTH - 2.0F * SPRITE_HALF_DEPTH;
 
         float facing = belt ? slot.m20() * slot.m30() : slot.m22();
 
@@ -117,6 +123,10 @@ public final class HolsterPose {
         laid.centre().negate(offset);
         offset.z += outward * Math.max(depth, 0.0F);
 
+        if (isShield(stack)) {
+            offset.z -= outward * Math.clamp(laid.grip(state, outward), 0.0F, Math.max(gripRoom, 0.0F));
+        }
+
         place(turn, offset);
     }
 
@@ -138,9 +148,7 @@ public final class HolsterPose {
         ItemTransform hand = LAYERS.getFirst().hand();
         ItemTransform frame = LAYERS.getFirst().frame();
 
-        boolean solid = stack.getItem() instanceof BlockItem
-            || stack.getItem() instanceof ShieldItem
-            || stack.is(SHIELDS);
+        boolean solid = stack.getItem() instanceof BlockItem || isShield(stack);
         Vector3f size = shape.size();
         int longest = size.maxComponent();
         int thinnest = size.minComponent();
@@ -172,6 +180,10 @@ public final class HolsterPose {
         return new Quaternionf()
             .rotateZ(slant)
             .mul(rest);
+    }
+
+    private static boolean isShield(ItemStack stack) {
+        return stack.getItem() instanceof ShieldItem || stack.is(SHIELDS);
     }
 
     private static boolean isMirroredSprite(ItemTransform hand) {
@@ -238,6 +250,22 @@ public final class HolsterPose {
 
         Vector3f centre() {
             return this.min.add(this.max, new Vector3f()).mul(0.5F);
+        }
+
+        // How far the handle reaches toward the wearer past the shield's rim.
+        float grip(ItemStackRenderState state, float outward) {
+            Vector3f centre = this.centre();
+            Vector3f reach = this.size().mul(RIM / 2.0F);
+            Bounds rim = new Bounds(new Vector3f(Float.POSITIVE_INFINITY), new Vector3f(Float.NEGATIVE_INFINITY));
+
+            state.visitExtents(point -> {
+                if (Math.abs(point.x() - centre.x) >= reach.x || Math.abs(point.y() - centre.y) >= reach.y) {
+                    rim.min.min(point);
+                    rim.max.max(point);
+                }
+            });
+
+            return outward > 0.0F ? rim.min.z - this.min.z : this.max.z - rim.max.z;
         }
     }
 }
