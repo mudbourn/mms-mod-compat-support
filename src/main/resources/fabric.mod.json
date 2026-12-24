@@ -30,8 +30,6 @@
     "mms_compat.lambdynlights.mixins.json",
     "mms_compat.rsls.mixins.json",
     "mms_compat.bubblellaneous.mixins.json",
-    "mms_compat.brewinchat.mixins.json",
-    "mms_compat.chatpatches.mixins.json",
     "mms_compat.alexscaves.mixins.json",
     "mms_compat.iris.mixins.json",
     "mms_compat.mait.mixins.json",

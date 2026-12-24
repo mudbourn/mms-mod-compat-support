@@ -20,8 +20,6 @@
     "DispenseStackRemainderMixin"
   ],
   "client": [
-    "ChatEmojiMixin",
-    "ChatEmojiSuggestionsMixin",
     "DoubleBlurGuardMixin",
     "OitMissingPipelineGuardMixin",
     "OitMissingPipelineSolidPhaseMixin",
