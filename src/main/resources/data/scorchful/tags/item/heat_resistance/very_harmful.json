@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fangs_n_claws:fur_helmet",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:fur_chestplate",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:fur_leggings",
+      "required": false
+    },
+    {
+      "id": "fangs_n_claws:fur_boots",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_helmet",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_chestplate",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_leggings",
+      "required": false
+    },
+    {
+      "id": "frostiful:fur_boots",
+      "required": false
+    }
+  ]
+}

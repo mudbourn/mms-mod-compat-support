@@ -1,0 +1,11 @@
+{
+  "mms_compat:live_label": {
+    "entrypoints": {
+      "client": "info.mudbourn.mmscompat.client.label.LiveLabelWthitPlugin"
+    },
+    "side": "*",
+    "required": [
+      "wthit"
+    ]
+  }
+}

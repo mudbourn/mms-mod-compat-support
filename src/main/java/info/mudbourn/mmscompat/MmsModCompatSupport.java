@@ -3,6 +3,7 @@ package info.mudbourn.mmscompat;
 import info.mudbourn.mmscompat.bubble.BubbleContent;
 import info.mudbourn.mmscompat.ca.LanternHolster;
 import info.mudbourn.mmscompat.carpet.CarpetPayloadRegistration;
+import info.mudbourn.mmscompat.frostiful.ColdGear;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
 import org.slf4j.Logger;
@@ -33,6 +34,10 @@ public class MmsModCompatSupport implements ModInitializer {
         if (FabricLoader.getInstance().isModLoaded("combatamenities")
             && FabricLoader.getInstance().isModLoaded("frostiful")) {
             LanternHolster.register();
+        }
+
+        if (FabricLoader.getInstance().isModLoaded("frostiful")) {
+            ColdGear.register();
         }
 
         // Perfect blocks skip Combat Amenities' shield cooldown

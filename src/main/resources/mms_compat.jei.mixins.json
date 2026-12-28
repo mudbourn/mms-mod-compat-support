@@ -5,7 +5,8 @@
   "plugin": "info.mudbourn.mmscompat.mixin.jei.JeiMixinGate",
   "client": [
     "JeiChatTooltipNullStyleMixin",
-    "JeiLifecycleReRegisterMixin"
+    "JeiLifecycleReRegisterMixin",
+    "JeiModNameMixin"
   ],
   "injectors": {
     "defaultRequire": 1
