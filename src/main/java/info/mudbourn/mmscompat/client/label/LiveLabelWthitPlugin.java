@@ -15,7 +15,7 @@ import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
 
 public final class LiveLabelWthitPlugin implements IWailaClientPlugin, IEventListener {
-    private static final int PRIORITY = 2000;
+    private static final int PRIORITY = 4000;
 
     @Override
     public void register(IClientRegistrar registrar) {
