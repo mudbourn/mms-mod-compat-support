@@ -17,9 +17,7 @@ public final class ColdGear {
         "wizards:frost_robe_",
         "wizards:netherite_",
         "paladins:netherite_",
-        "aerialhell:arsonist_",
-        "mms_weapons:heavy_phoenix_",
-        "mms_weapons:phoenix_"
+        "aerialhell:arsonist_"
     );
 
     private static final List<String> COLD = List.of(
